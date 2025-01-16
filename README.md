@@ -17,7 +17,7 @@ This repository contains a live coding setup combining TidalCycles for sound gen
 
 Here’s a demonstration of the TidalCycles and Hydra integration in action:
 
-[![Watch the demo](./assets/thumbnail.jpg)](https://youtu.be/8g4t1AS1lEQ)
+[![Watch the demo](./assets/thumbnail.jpg)](https://youtu.be/S3nrUy90_Rs?si=XrBGmIf5o3WicIQ5)
 
 > *Click the image to watch the video on YouTube.*
 
