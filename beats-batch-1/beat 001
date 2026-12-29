@@ -1,5 +1,9 @@
 -- i'm a comment
+-- https://tidalcycles.org/docs/patternlib/tutorials/workshop
 
 d1
   $ s "hh*8"
-  
+
+  d1 $ s "bd*8" # pan (slow 4 $ sine)
+  d1 $ s "moog*16" # n "<0 1 2>"
+  # legato 1 # cutoff (range 200 2400 $ saw) # resonance 0.2
