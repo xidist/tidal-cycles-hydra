@@ -15,25 +15,40 @@ do
   d3 $ sound "drum drum drum drum" # vowel "a"
   d1 $ sound "drum drum drum drum" # vowel "a o e e"
 
+-- Run one example at a time with Ctrl+Enter. Each replaces d1.
 --pan
-do
-  d1 $ sound "bd hh sn:1 hh sn:1 hh" # gain "1 0.7 0.5"
-  d1 $ speed "1 2 4" # sound "jungbass:6"
-  d1 $ up "0 ~ 12 24" # sound "jungbass:6"
-  d1 $ sound "numbers:1 numbers:2 numbers:3 numbers:4" # pan "0 0.5 1"
+d1 $ sound "bd hh sn:1 hh sn:1 hh" # gain "1 0.7 0.5"
+
+d1 $ speed "1 2 4" # sound "jungbass:6"
+
+d1 $ up "0 ~ 12 24" # sound "jungbass:6"
+
+d1 $ sound "numbers:1 numbers:2 numbers:3 numbers:4" # pan "0 0.5 1"
+
 --feedback and resonance
-do
-  d1 $ sound "kurt:4 kurt:4" # shape "0 0.78" # gain "0.7"
-  d1 $ sound "cp" # delay 0.8 # delaytime (1/6) # delayfeedback 0.6 # lock 1
-  d1 $ sound "industrial:3*4" # delay "<0 0.4 0.8>" # delaytime "0.2 0.05" # delayfeedback "<0.5 0.9>" # lock 1
-  d1 $ sound "[~ sn]*2" # dry 0.4 # room 0.6 # size 0.8
-  d1 $ sound "tabla*4" # n "0 1 2 3" # cutoff 400 # resonance 0.2
-  d1 $ sound "tabla*4" # n "0 1 2 3" # hcutoff 600 # hresonance 0.2
---slow, fasf, hurry
-do
-  d1 $ sound "tabla*4" # n "0 1 2 3" # hcutoff 600 # hresonance 0.2
-  d1 $ fast 2 $ sound "arpy arpy:1 arpy:2 arpy:3"
-  d1 $ fast 0.5 $ sound "arpy arpy:1 arpy:2 arpy:3"
-  d1 $ sound "arpy arpy arpy:1 arpy:2"
-  d1 $ hurry 2 $ sound "arpy arpy arpy:1 arpy:2"
-  d1 $ hurry 0.5 $ sound "arpy arpy arpy:1 arpy:2"
+d1 $ sound "kurt:4 kurt:4" # shape "0 0.78" # gain "0.7"
+
+d1 $ sound "cp" # delay 0.8 # delaytime (1/6) # delayfeedback 0.6 # lock 1
+
+d1 $ sound "industrial:3*4" # delay "<0 0.4 0.8>" # delaytime "0.2 0.05" # delayfeedback "<0.5 0.9>" # lock 1
+
+d1 $ sound "[~ sn]*2" # dry 0.4 # room 0.6 # size 0.8
+
+d1 $ sound "tabla*4" # n "0 1 2 3" # cutoff 400 # resonance 0.2
+
+d1 $ sound "tabla*4" # n "0 1 2 3" # hcutoff 600 # hresonance 0.2
+
+--slow, fast, hurry
+d1 $ sound "tabla*4" # n "0 1 2 3" # hcutoff 600 # hresonance 0.2
+
+d1 $ fast 2 $ sound "arpy arpy:1 arpy:2 arpy:3"
+
+d1 $ fast 0.5 $ sound "arpy arpy:1 arpy:2 arpy:3"
+
+d1 $ sound "arpy arpy arpy:1 arpy:2"
+
+d1 $ hurry 2 $ sound "arpy arpy arpy:1 arpy:2"
+
+d1 $ hurry 0.5 $ sound "arpy arpy arpy:1 arpy:2"
+
+hush
