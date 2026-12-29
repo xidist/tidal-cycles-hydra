@@ -8,12 +8,13 @@ d1
   --d1 $ s "bd*8" # pan (slow 4 $ sine)
   --d1 $ s "moog*16" # n "<0 1 2>" # legato 1 # cutoff (range 200 2400 $ saw) # resonance 0.2
 
-d1 $ sound "drum"
-p 4321 $ s "hh hh"
-p "juliet" $ s "hh*4"
+-- Ctrl+Enter runs all three together. Shift+Enter runs one pattern line.
+do
+  d1 $ sound "drum"
+  p 4321 $ s "hh hh"
+  p "juliet" $ s "hh*4"
 
-once $ s "trump"
-
+once $ s "trump"
 
 hush --stop all paterns
 
