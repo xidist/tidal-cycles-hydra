@@ -5,6 +5,16 @@
 d1
   $ s "hh*8"
 
-  d1 $ s "bd*8" # pan (slow 4 $ sine)
-  d1 $ s "moog*16" # n "<0 1 2>"
-  # legato 1 # cutoff (range 200 2400 $ saw) # resonance 0.2
+  --d1 $ s "bd*8" # pan (slow 4 $ sine)
+  --d1 $ s "moog*16" # n "<0 1 2>" # legato 1 # cutoff (range 200 2400 $ saw) # resonance 0.2
+
+d1 $ sound "drum"
+p 4321 $ s "hh hh"
+p "juliet" $ s "hh*4"
+
+once $ s "trump"
+
+
+hush --stop all paterns
+
+panic --kil all on superdirt too
